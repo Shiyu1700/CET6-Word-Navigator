@@ -1,0 +1,33 @@
+{
+  "environment": {
+    "os": "linux",
+    "release": "6.18.64",
+    "arch": "x64",
+    "node": "v24.24.0"
+  },
+  "iterations": 50,
+  "wordCount": 1500,
+  "metrics": {
+    "read_parse_validate": {
+      "mean_ms": 10.758,
+      "p90_ms": 19.546,
+      "max_ms": 32.368
+    },
+    "plan_and_stats": {
+      "mean_ms": 0.956,
+      "p90_ms": 2.379,
+      "max_ms": 5.138
+    },
+    "question_and_answer": {
+      "mean_ms": 1.153,
+      "p90_ms": 2.275,
+      "max_ms": 13.075
+    },
+    "snapshot_validate_serialize": {
+      "mean_ms": 0.102,
+      "p90_ms": 0.13,
+      "max_ms": 1.29
+    }
+  },
+  "scope": "Node.js 本地业务逻辑；不包括浏览器 DOM、网络、真实 localStorage 或音频。"
+}
